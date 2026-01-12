@@ -1,3 +1,3 @@
-d = {1: 2}
+cmds = list(map(int, input().split()))
 
-print(1 in d)
+print(cmds[0])
